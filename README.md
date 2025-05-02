@@ -4,8 +4,8 @@ Etichette is a Web App that turns CSV data about a record collection into Jukebo
 
 What the final result should look like:
 
-![Jukebox With Strips](images/jukebox.jpg)
+![Jukebox With Strips](src/images/jukebox.jpg)
 
-![Etichette](images/etichette.jpg)
+![Etichette](src/images/etichette.jpg)
 
-![Jukebox Strips](images/jukebox-title-strips.png)
+![Jukebox Strips](src/images/jukebox-title-strips.png)
