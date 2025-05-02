@@ -1,17 +1,19 @@
 <?php
 
-require_once __DIR__ . "/../vendor/autoload.php";
+use Mpdf\Mpdf;
+
+require_once __DIR__ . "/vendor/autoload.php";
 
 interface Template
 {
-    function writeStrip(tFPDF $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef);
+    function writeStrip(Mpdf $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef);
 }
 
 class Template1 implements Template
 {
-    function writeStrip(tFPDF $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef)
+    function writeStrip(Mpdf $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef)
     {
-        $pdf->SetFont('DejaVu', '', 14);
+        $pdf->SetFont('markazitext', '', 14);
         $pdf->Write(5, $songA . "\n");
         $pdf->Write(5, $artistA . "\n");
         if ($artistB != "") {
@@ -23,9 +25,9 @@ class Template1 implements Template
 
 class Template2 implements Template
 {
-    function writeStrip(tFPDF $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef)
+    function writeStrip(Mpdf $pdf, $csvLine, $songA, $songB, $artistA, $artistB, $imageRef)
     {
-        $pdf->SetFont('Scheherazade', '', 14);
+        $pdf->SetFont('markazitext', '', 14);
         $pdf->Write(5, $songA . "\n");
         $pdf->Write(5, $artistA . "\n");
         if ($artistB != "") {

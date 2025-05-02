@@ -1,13 +1,14 @@
 <?php
 
-require_once __DIR__ . "/../vendor/autoload.php";
+use Mpdf\Mpdf;
+
+require_once __DIR__ . "/vendor/autoload.php";
 require_once __DIR__ . "/Template.php";
 
 class StripWriter
 {
-    function writeStrip(tFPDF $pdf, $csvLine)
+    function writeStrip(Mpdf $pdf, $csvLine)
     {
-
         $templateNum = $this->getCsvCell($csvLine, 0);
         $songA = $this->getCsvCell($csvLine, 1);
         $songB = $this->getCsvCell($csvLine, 2);
@@ -15,7 +16,6 @@ class StripWriter
         $artistB = $this->getCsvCell($csvLine, 4);
         $imageRef = $this->getCsvCell($csvLine, 5);
 
-        $template = null;
         switch ($templateNum) {
             case "1":
                 $template = new Template1();

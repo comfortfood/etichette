@@ -1,5 +1,5 @@
 {
   "require": {
-    "setasign/tfpdf": "^1.31"
+    "mpdf/mpdf": "^8.2"
   }
 }
